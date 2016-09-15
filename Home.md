@@ -19,3 +19,13 @@ Imaad
 #Gameplay#
 ---
 #Assets#
++Players
++Map
++Ships
++Instruction
++Rules
++Images
++Sounds
++Languages
++Reset and random button
+
