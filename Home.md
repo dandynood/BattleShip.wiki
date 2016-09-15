@@ -13,6 +13,7 @@ Imaad
 #Overview of the gameplay#
 ---
 #Game screens and flow#
+![](wiki/Images/gameboard.png)
 ---
 #User Interface#
 ![Grid](wiki/Images/battleship-grid.jpg)
