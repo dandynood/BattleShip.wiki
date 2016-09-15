@@ -1,4 +1,4 @@
-[[master/images/Battleship-1.jpg]]
+![](Images/battleship-1.jpg)
 # Team and title details #
 ---
 #Overview of the gameplay#
