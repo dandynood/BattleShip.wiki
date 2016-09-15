@@ -1,4 +1,4 @@
-[[blob/master/images/Battleship-1.jpg]]
+[[master/images/Battleship-1.jpg]]
 # Team and title details #
 ---
 #Overview of the gameplay#
