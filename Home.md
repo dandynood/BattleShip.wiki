@@ -3,7 +3,7 @@
 ## Team 01 of Group 2 SWE20001 ##
 James
 
-Haizen
+Haizan
 
 Frederick
 
@@ -11,10 +11,14 @@ Imaad
 
 ---
 #Overview of the gameplay#
+Battleship is a 2 player guessing game which involves players guessing the coordinates of their opponent's ship on a grid map provided while marking which area has been strike. The goal is to ultimately destroy all the opponent's ships.
+
 ---
 #Game screens and flow#
+![](wiki/Images/gameboard.png)
 ---
 #User Interface#
+![Grid](wiki/Images/battleship-grid.jpg)
 ---
 #Gameplay#
 ---
