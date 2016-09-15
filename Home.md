@@ -15,6 +15,7 @@ Imaad
 #Game screens and flow#
 ---
 #User Interface#
+![Grid](wiki/Images/battleship-grid.jpg)
 ---
 #Gameplay#
 ---
