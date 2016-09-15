@@ -1,4 +1,4 @@
-![](wiki/Images/Battleship-q.jpg)![](Images/Battleship-1.jpg)
+![](wiki/Images/Battleship-1.jpg)
 # Team and title details #
 ## Team 01 of Group 2 SWE20001 ##
 James
