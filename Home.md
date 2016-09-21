@@ -21,8 +21,8 @@ Battleship is a 2 player guessing game which involves players guessing the coord
 ![Grid](wiki/Images/battleship-grid.jpg)
 ![](wiki/Images/gameboard.png)
 ---
-#GamePlay#
-Battleship
+#Overview of the gameplay#
+Battleship is a 2 player guessing game which involves players guessing the coordinates of their opponent's ship on a grid map provided while marking which area has been strike. The goal is to ultimately destroy all the opponent's ships.
 ---
 #Assets#
 1. Players
