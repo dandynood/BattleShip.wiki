@@ -7,7 +7,6 @@ Haizan
 
 Frederick
 
-Imaad
 
 ---
 #Overview of the gameplay#
