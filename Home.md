@@ -22,14 +22,7 @@ Battleship is a 2 player guessing game which involves players guessing the coord
 ![](wiki/Images/gameboard.png)
 ---
 #Gameplay#
-This game allows up to 2 players.   
-Each player sets up their ships in their own grids and take turns attacking each other's ships.  
-When declaring an attack, the attacking player must announce which grid their attacking.   
-Example: "Attacking grid A2".   
-
-If a player is hit, then their ships take a damage based on the position it is in.   
-The respective ship is sunk when the entire ship has taken hits from the opposing player.
-
+Battleship is a strategy game for two players. In this game, players have to locate five ships on the grid where they cannot locate the ship near to each other. After locating the ships, both players have to guess the location of the opponent's hidden ship. Players take turns calling out a row and column, attempting to name a square containing enemy ships. One click on the grid will reveal the location. If the player successfully hit the hidden ship, an X mark will appear on the grid and the player gets to have one more chance to guess. Player who eliminates their opponent’s ships faster wins the game. 
 ---
 #Assets#
 1. Players
