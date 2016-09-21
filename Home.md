@@ -22,12 +22,12 @@ Battleship is a 2 player guessing game which involves players guessing the coord
 ![](wiki/Images/gameboard.png)
 ---
 #Gameplay#
-This game allows up to 2 players.
-Each player sets up their ships in their own grids and take turns attacking each other's ships.
-When declaring an attack, the attacking player must announce which grid their attacking.
-Example: "Attacking grid A2".
+This game allows up to 2 players.   
+Each player sets up their ships in their own grids and take turns attacking each other's ships.  
+When declaring an attack, the attacking player must announce which grid their attacking.   
+Example: "Attacking grid A2".   
 
-If a player is hit, then their ships take a damage based on the position it is in.
+If a player is hit, then their ships take a damage based on the position it is in.   
 The respective ship is sunk when the entire ship has taken hits from the opposing player.
 
 ---
