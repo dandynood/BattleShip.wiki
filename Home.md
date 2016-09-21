@@ -31,6 +31,7 @@ Battleship is a 2 player guessing game which involves players guessing the coord
 1. Sounds
 1. Languages
 1. Reset and random button
+
 ---
 #GamePlay#
 qweqwe
