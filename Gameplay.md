@@ -1,4 +1,4 @@
-#GamePlay#
+![](wiki/Images/progress)#GamePlay#
 
 Battleship is a strategy game for two players.  
 In this game, players have to locate five ships on the grid where they cannot locate the ship near to each other. After locating the ships, both players have to guess the location of the opponent's hidden ship.  
