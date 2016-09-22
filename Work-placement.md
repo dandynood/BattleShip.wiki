@@ -1,7 +1,7 @@
 # Things to do #
 
-## James ##
+## James 
 
-## Haizan ## 
+Haizan 
 
-## Frederick ## 
+Frederick ##
