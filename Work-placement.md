@@ -1,1 +1,7 @@
-test
+# Things to do #
+
+## James ##
+
+## Haizan ## 
+
+## Frederick ## 
