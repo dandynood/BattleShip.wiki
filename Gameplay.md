@@ -1,4 +1,3 @@
-![](Images/progress.png)
 #GamePlay#
 
 Battleship is a strategy game for two players.  
