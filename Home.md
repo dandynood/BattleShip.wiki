@@ -7,7 +7,6 @@ Haizan
 
 Frederick
 
-Imaad
 
 ---
 #Overview of the gameplay#
@@ -15,13 +14,21 @@ Battleship is a 2 player guessing game which involves players guessing the coord
 
 ---
 #Game screens and flow#
-![](wiki/Images/gameboard.png)
+
 ---
 #User Interface#
 ![Grid](wiki/Images/battleship-grid.jpg)
+![](wiki/Images/gameboard.png)
+
 ---
-#Gameplay#
+
+#GamePlay#
+Battleship is a strategy game for two players. In this game, players have to locate five ships on the grid where they cannot locate the ship near to each other. After locating the ships, both players have to guess the location of the opponent's hidden ship. Players take turns calling out a row and column, attempting to name a square containing enemy ships. One click on the grid will reveal the location. If the player successfully hit the hidden ship, an X mark will appear on the grid and the player gets to have one more chance to guess. Player who eliminates their opponent’s ships faster wins the game.
+
+![](wiki/Images/progress.png)
+
 ---
+
 #Assets#
 1. Players
 1. Map
@@ -32,4 +39,3 @@ Battleship is a 2 player guessing game which involves players guessing the coord
 1. Sounds
 1. Languages
 1. Reset and random button
-
