@@ -14,6 +14,7 @@ Battleship is a 2 player guessing game which involves players guessing the coord
 
 ---
 #Game screens and flow#
+![GameScreen](wiki/Images/game-screen.png)
 
 ---
 #User Interface#
