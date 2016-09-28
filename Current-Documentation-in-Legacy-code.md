@@ -37,6 +37,7 @@ This details the current legacy code's documentation, specifically the TODOs and
     Codes here are to manage the screen when the game ends.  
   
 ----
-
-
-
+  
+FIXME  
+  
+- HighScoreController 
