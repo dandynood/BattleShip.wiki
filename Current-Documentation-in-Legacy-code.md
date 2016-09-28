@@ -27,13 +27,13 @@ This details the current legacy code's documentation, specifically the TODOs and
 **7. GameLogic**  
     This is the code that sets up the SwinGame codes.  
   
-**8. MenuController  **
+**8. MenuController**  
     The codes handle the UI for the game which includes setting the layout as well as getting user inputs in the menus.  
   
-**9. DiscoverController  **
+**9. DiscoverController**  
     During the battle phases of the game, this code handles the input from the player. For example the mouse location of the player.  
   
-**10. EndingGameController  **
+**10. EndingGameController**  
     Codes here are to manage the screen when the game ends.  
   
 ----
