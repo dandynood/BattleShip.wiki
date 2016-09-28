@@ -1,3 +1,5 @@
 # Problems with the code #
 
-This is to document the current problems with the code in the battleship program
+ISeaGrid is incomplete, the method Changed is used by SeaGrid and SeaGridAdapter 
+
+There is some problem with the DeploymentHandler or related that causes the ship to not deploy where clicked on the grid but somewhere below instead.
