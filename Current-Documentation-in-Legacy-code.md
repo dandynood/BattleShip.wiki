@@ -40,4 +40,5 @@ This details the current legacy code's documentation, specifically the TODOs and
   
 FIXME  
   
-- HighScoreController 
+- HighScoreController (Scores need to be updated)  
+- GameController (Deployment phase regarding the ships locations)
