@@ -22,7 +22,7 @@
     Line 17, 18, 20, 38  
   
 **UtilityFunctions**  
-    IsMouseInRectangle  
+    IsMouseInRectangle()  
     _Point2Dmouse = null_ is changed to _Point2Dmouse = default(Point2D)_  
   
 **GameController**  
